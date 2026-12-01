@@ -98,7 +98,7 @@ More details [here](https://intranet.cnrs.fr/Cnrs_pratique/recruter/conges/Docum
 
 ## ENS
 
-ENS uses the HAMAC platform, to access it, go to the 'environnement numérique de travail' of the ENS [here](http://ent.ens.fr){:target="_blank"}. Click the 'Connexion' button on the right of the page and enter your ENS credentials.
+ENS uses the HAMAC platform, to access it, go to the 'environnement numérique de travail' of the ENS [here](https://intranet.ens.psl.eu/){:target="_blank"}. Click the 'Connexion' button on the right of the page and enter your ENS credentials.
 Then in the 'Services' tab, click on 'Hamac'.
 
 ![ENS ENT (environnement numérique de travail) website. Login page](../ressources/img/connect-ENT.png)
